@@ -1,0 +1,53 @@
+.transaction-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.form-header {
+    margin-bottom: var(--space-4);
+    text-align: center;
+}
+
+.form-type-label {
+    font-size: var(--text-lg);
+    font-weight: var(--font-bold);
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.form-type-label.income {
+    color: var(--color-success);
+}
+
+.form-type-label.expense {
+    color: var(--color-error);
+}
+
+.form-row {
+    display: flex;
+    gap: var(--space-4);
+}
+
+.form-row>* {
+    flex: 1;
+}
+
+.form-textarea {
+    resize: vertical;
+    font-family: inherit;
+    min-height: 80px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border-light);
+}
+
+.form-actions button {
+    min-width: 100px;
+}

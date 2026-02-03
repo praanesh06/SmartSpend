@@ -1,0 +1,48 @@
+.fab-container {
+    position: fixed;
+    bottom: var(--space-8);
+    right: var(--space-8);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    z-index: var(--z-fixed);
+}
+
+.fab-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-full);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--shadow-lg);
+    transition: all var(--transition-base);
+    color: white;
+}
+
+.fab-btn:hover {
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: var(--shadow-xl);
+}
+
+.fab-btn:active {
+    transform: scale(0.95);
+}
+
+.fab-income {
+    background-color: var(--color-success);
+}
+
+.fab-income:hover {
+    background-color: var(--color-success-hover);
+}
+
+.fab-expense {
+    background-color: var(--color-accent-primary);
+}
+
+.fab-expense:hover {
+    background-color: var(--color-accent-primary-hover);
+}
